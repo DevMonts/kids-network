@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237943749240",
+    "project_id": "rede-kids-1c1b3",
+    "storage_bucket": "rede-kids-1c1b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237943749240:android:fe96e382b67ad031138b8d",
+        "android_client_info": {
+          "package_name": "br.com.monts.redekids"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTtzAmcs_ghO6ldGEhXKNUG8ia_7X2NcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
